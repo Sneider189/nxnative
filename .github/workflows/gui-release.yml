@@ -5,6 +5,7 @@
 name: gui-release
 
 on:
+  worflow_dispatch:
   push:
     branches: [main]
     paths:
