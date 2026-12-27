@@ -6,8 +6,7 @@ name: gui-release
 
 on:
 workflow_dispatch:
-branch_protection_rule:
- push:
+push:
     branches: [main]
     paths:
       - 'gui/**'
